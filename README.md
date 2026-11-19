@@ -122,3 +122,19 @@ python3 -m unittest discover -s tests
 ## License
 
 This project is open source and available under the [MIT License](https://www.google.com/search?q=LICENSE).
+
+---
+
+## Engineering portfolio overview
+
+**Skills demonstrated:** Python, React, API development, numerical calculations, modular design, and unit testing.
+
+**Problem:** Physiological equations are often spread across references and calculators with inconsistent assumptions. This project organizes common anthropometric, hemodynamic, respiratory, oxygenation, and unit-conversion calculations into a browsable application.
+
+**Implementation:** Python calculation modules live in `backend/physiology/`; the backend API is in `backend/api.py`, the React interface is in `frontend/`, and calculator tests are in `backend/tests/`.
+
+**Review the code:** Start with `backend/physiology/` to inspect formulas and `backend/tests/test_calculators.py` for example checks. Run backend tests with `python -m unittest discover -s backend/tests` from the repository root, subject to installed dependencies. The frontend has its own `package.json` and can be started from `frontend/`.
+
+**Scope:** Educational calculations, not a validated clinical decision-support system. Confirm input units, physiological assumptions, and numerical edge cases before interpreting outputs.
+
+**Next engineering steps:** Expand boundary-condition tests, document API request/response examples, add continuous integration, and capture a UI screenshot or demo after verification.
